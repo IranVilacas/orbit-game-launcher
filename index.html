@@ -1,0 +1,7 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orbit Game Launcher</title><link rel="stylesheet" href="src/style.css"></head>
+<body><header><h1>🚀 Orbit Game Launcher</h1><p>Biblioteca original de jogos para PC e web. Sem emulação, sem arquivos de console.</p><div id="stats"></div></header>
+<main><section class="toolbar"><input id="search" placeholder="Buscar jogo, gênero ou tag..." aria-label="Buscar"><select id="genre"><option value="">Todos os gêneros</option></select><select id="sort"><option value="title">Título</option><option value="rating">Nota</option><option value="playtime">Tempo jogado</option><option value="recent">Recentes</option></select><label><input type="checkbox" id="fav"> Favoritos</label><label><input type="checkbox" id="inst"> Instalados</label></section>
+<section id="grid" class="grid"></section>
+<section class="panel"><h2>Adicionar jogo</h2><form id="addForm"><input name="title" required placeholder="Título"><input name="id" required placeholder="id-do-jogo" pattern="[a-z0-9-]+"><select name="genre" id="addGenre"></select><input name="launchUrl" placeholder="https://..."><button>Adicionar</button></form>
+<h2>Biblioteca</h2><button id="exportBtn">Exportar JSON</button> <label class="file">Importar JSON <input id="importFile" type="file" accept="application/json" hidden></label><p id="msg" role="status"></p></section></main>
+<script src="src/launcher.js"></script><script src="src/app.js"></script></body></html>

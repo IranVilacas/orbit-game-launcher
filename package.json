@@ -1,0 +1,1 @@
+{"description":"Original PC/web game launcher and library. No emulation, no console files.","engines":{"node":">=18"},"name":"orbit-game-launcher","private":true,"scripts":{"check":"node --check src/launcher.js && node --check src/app.js","test":"node --test"},"version":"1.0.0"}
