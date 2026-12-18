@@ -37,3 +37,12 @@ npm run check
 
 ## English
 Original PC/web game launcher and library in vanilla HTML/CSS/JavaScript. No emulation, no ROMs, no console files. Search, filters, favorites, install state, playtime, stats, add your own games, JSON export/import and local persistence. Open `index.html` to run; `npm test` to test.
+
+---
+<!-- marca-iran-vilacas -->
+### ✦ Marca do autor
+
+**Iran Vilacas** — Analista de Desenvolvimento Jr. | Sistemas de Informação  
+[GitHub](https://github.com/IranVilacas) · [LinkedIn](https://www.linkedin.com/in/iran-vilacas-0ba99320a/) · Rio das Ostras/RJ, Brasil
+
+> Construído com curiosidade, código e persistência. — **Iran Vilacas**
